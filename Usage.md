@@ -1,15 +1,3 @@
-# Rimworld-FixedPawnGenerate
-可以生成固定人物的mod
-
-A mod that can generate fixed characters
-
-## Introduction
-这个mod可以生成固定的世界人物，只需要编写xml配置文件
-
-This mod allows the generation of fixed world characters by simply writing an XML configuration file.
-
-## Usage
-
 开始之前，你需要一些基础的Rimworld Xml mod的基本知识，但也不需要很多，只要会写About.xml和一个Def文件即可。参阅: [About.xml](https://rimworldwiki.com/wiki/Modding_Tutorials/About.xml), [Defs](https://rimworldwiki.com/wiki/Modding_Tutorials/Defs)
 
 关于Def文件，可以参考mod内的ExampleDef.xml。
