@@ -15,13 +15,13 @@ Except for race, the race is the defName of Thingdef, or the race parameter of P
 
 All Defs can be found under {Rimworld installation directory}\Data, it is recommended to use Visual Studio Code, press Ctrl+Shift+F.
 
-### Params
+# Params
 
 如果参数没有被设置，那么该参数会按照原版逻辑生成。
 
 If the parameter is not set, it will be generated according to the original logic.
 
-#### 1. Match
+## 1. Match
 
 ```xml
 <faction>PlayerColony</faction>
@@ -45,7 +45,7 @@ Fields not set indicate a full match, for example, the following code matches al
 
 Warming: When generating characters, they might appear in unexpected places, such as a child being born during pregnancy or a duplicated obelisk (now fixed). This could cause some bugs. In such cases, you can contact me, and I will fix it.
 
-#### 2. Generate Rate
+## 2. Generate Rate
 
 ```xml
 <generateWeight>1</generateWeight>
@@ -61,7 +61,7 @@ generateWeight sets the generation weight of the matched configuration, the high
 generateRate sets the generation rate of the matched configuration, between 0~1.
 isUnique sets whether the Pawn is unique, a unique Pawn will only be generated once, except in the starting character selection interface.
 
-#### 3. Xenotype
+## 3. Xenotype
 
 ```xml
 <xenotype MayRequire="ludeon.rimworld.biotech">Pigskin</xenotype>
@@ -82,7 +82,7 @@ Currently, the customXenotype field has some bugs, it may not match the custom x
 
 customXenotype has a higher priority than xenotype. If customXenotype is not found, then xenotype will be used.
 
-#### 4. Personal Info
+## 4. Personal Info
 
 ```xml
 <age>13.5</age>
@@ -106,7 +106,7 @@ gender: Gender, fill in Female or Male, 1 or 2 is also possible.
 
 firstName, nickName, lastName: Character's name
 
-#### 5. Head and Body
+## 5. Head and Body
 
 ```xml
 <beard>Anchor</beard>
@@ -132,7 +132,7 @@ faceTatoo，bodyTatoo，favoriteColor需要文化DLC。
 hairColor, skinColor, favoriteColor use RGB colors
 faceTatoo, bodyTatoo, favoriteColor require the Ideology DLC.
 
-#### 6. inventory
+## 6. inventory
 
 ```xml
 <equipment>
@@ -172,7 +172,7 @@ faceTatoo, bodyTatoo, favoriteColor require the Ideology DLC.
 
 The inventory is divided into three parts: weapons, clothing, and possessions. Parts not set will be generated according to the original, while set parts will override the original items.
 
-#### 7. Skills、Hediffs、Traits
+## 7. Skills、Hediffs、Traits
 
 ```xml
 <skills>
@@ -224,7 +224,7 @@ The inventory is divided into three parts: weapons, clothing, and possessions. P
 Only the defined parts of skills will be overwritten
 For traits, if it's a singular trait like Kind, the degree can be omitted; if it's a spectrum trait like Nerves, the degree must be set because they don't have a degree=0. For example, Nerves's degree can be -1, -2, 1, 2.
 
-#### 8. comps、abilities(Advance)
+## 8. comps、abilities(Advance)
 
 ```xml
 <abilities>
@@ -252,9 +252,9 @@ The writing method of this mod is the same as the <comps> under the original <Th
 
 This allows to keep the original race while adding comp.
 
-## Comps
+# Comps
 
-### CompTachie
+## CompTachie
 
 ```xml
 <--Example-->
@@ -271,7 +271,7 @@ This allows to keep the original race while adding comp.
 
 texture 字段支持绝对路径
 
-## Scenario
+# Scenario
 
 本mod提供一个自定义剧本的功能，只需要如下设置
 
