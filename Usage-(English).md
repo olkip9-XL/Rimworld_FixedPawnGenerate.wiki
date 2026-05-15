@@ -70,6 +70,15 @@ Currently, the customXenotype field has some bugs, it may not match the custom x
 
 customXenotype has a higher priority than xenotype. If customXenotype is not found, then xenotype will be used.
 
+Forced dominant genes:：
+```xml
+<forcedGenes>
+<li>Ears_Cat</li>
+</forcedGenes>
+```
+
+Some xenotype genes that affect appearance may have multiple candidates, but only one can be dominant. This parameter can be used to force which gene is treated as the dominant one.
+
 ## 4. Personal Info
 
 ```xml
