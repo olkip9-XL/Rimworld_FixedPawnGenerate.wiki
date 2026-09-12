@@ -281,6 +281,71 @@ Shiroko
 ├── Lobby
 ├── KilledPawn
 
+## CompProperties_MirageApparel
+
+Provides apparel mirage functionality for pawns. Pawns with this comp can switch their apparel mirage at the dressing table.
+
+```xml
+<!-- Example -->
+<li Class="FixedPawnGenerate.CompProperties_MirageApparel">
+    <overrideApparel>
+        <li>ApparelA</li>
+        <li>ApparelB</li>
+    </overrideApparel>
+</li>
+```
+
+If the pawn is generated using FixedPawnDef, the default apparel mirage is the apparels configured in the FixedPawnDef.
+
+You can also use the `overrideApparel` parameter to override the default apparel settings.
+
+## CompProperties_PawnFlight
+
+Adds flight capability and a blur effect while flying. This comp depends on the original flight system.
+
+### Parameters
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `blurCount` | `int` | `3` | Maximum number of flight blur effects. |
+| `blurInterval` | `int` | `10` | Interval between generated flight blur effects (ticks). |
+| `blurAlpha` | `FloatRange` | `0.5f` to `1f` | Opacity range of the flight blur effect. |
+| `takeOffIconPath` | `string` | `UI/Icon/TakeOff` | Resource path for the takeoff command icon. Usually no need to modify. |
+| `landIconPath` | `string` | `UI/Icon/Land` | Resource path for the landing command icon. Usually no need to modify. |
+| `takeOffLabel` | `string` | `TakeOff` | Text label for the takeoff command. |
+| `landLabel` | `string` | `Land` | Text label for the landing command. |
+| `takeOffDesc` | `string` | `TakeOffDesc` | Description text for the takeoff command. |
+| `landDesc` | `string` | `LandDesc` | Description text for the landing command. |
+| `showGizmo` | `bool` | `true` | Whether to display the takeoff and landing button. |
+| `flyingHediff` | `HediffDef` | None | Hediff added while the pawn is flying. |
+| `maxFlightTime` | `float` | `9999f` | Maximum flight duration per flight (ticks). |
+| `flyingEffecter` | `EffecterDef` | None | Effect generated while flying. |
+| `flyingEffecterSpawnRadius` | `float` | `1f` | Spawn radius of the flight effect. |
+| `flyingEffecterSpawnInterval` | `int` | `10` | Interval between spawned flight effects (ticks). |
+
+## CompProperties_ThingTrail
+
+Adds a trailing object effect for pawns. When this comp and CompProperties_PawnFlight coexist, the trail effect is automatically switched when the flight state changes.
+
+### Parameters
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `trailTexturePath` | `string` | None | Texture path. |
+| `shaderType` | `ShaderTypeDef` | None | Shader type used by the trail. |
+| `shaderParameters` | `List<ShaderParameter>` | None | List of shader parameters. |
+| `widthCurve` | `SimpleCurve` | None | Curve describing how trail width changes over time. |
+| `transparencyCurve` | `SimpleCurve` | None | Curve describing how trail transparency changes over time. |
+| `color` | `Color` | `Color.white` | Trail color. |
+| `altitudeLayer` | `AltitudeLayer` | `AltitudeLayer.Projectile` | Height layer of the trail. |
+| `altitudeOffset` | `float` | `0f` | Height offset of the trail. |
+| `lifeTimeTicks` | `int` | `72` | Lifetime of the trail (ticks). |
+| `defaultActive` | `bool` | `true` | Whether the trail is active by default. |
+| `samplesPerTick` | `int` | `1` | Number of samples per tick. More samples create a smoother trail, but at higher performance cost. |
+| `trailFleck` | `FleckDef` | None | Fleck used inside the trail, often for spark effects. |
+| `trailFleckChanceCurve` | `SimpleCurve` | None | Probability curve for the trail fleck to appear. |
+
+
 # Scenario
 
 This mod provides a custom scenario feature, which only requires the following settings:
